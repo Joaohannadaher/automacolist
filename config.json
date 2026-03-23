@@ -1,0 +1,7 @@
+{
+    "excel_path": "C:\\Users\\SEU_USUARIO\\SUA_EMPRESA\\CAMINHO\\PARA\\PLANILHA.xlsx",
+    "excel_sheet_1": "NOME_DA_PLANILHA_1",
+    "excel_sheet_2": "NOME_DA_PLANILHA_2",
+    "sharepoint_site_url": "https://suaempresa.sharepoint.com/sites/SeuSite",
+    "sharepoint_list_title": "Nome da Lista SharePoint"
+}
